@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\bin\Debug\net10.0\ExceptionHandlingBestPracticesLab.exe
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\bin\Debug\net10.0\ExceptionHandlingBestPracticesLab.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\bin\Debug\net10.0\ExceptionHandlingBestPracticesLab.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\bin\Debug\net10.0\ExceptionHandlingBestPracticesLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\bin\Debug\net10.0\ExceptionHandlingBestPracticesLab.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\refint\ExceptionHandlingBestPracticesLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ExceptionHandlingBestPracticesLab.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 142 - Exception Handling Best Practices\ExceptionHandlingBestPracticesLab\obj\Debug\net10.0\ref\ExceptionHandlingBestPracticesLab.dll
